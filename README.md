@@ -2,9 +2,12 @@
   <img src="assets/banner_gar.png" alt="Banner Oficial G.A.R · 1º BPM" width="100%" />
 </p>
 
-# Bot G.A.R · 1º BPM — Gestão Operacional no Discord
+# Bot G.A.R · 1º BPM — Gestão Operacional no Discord (GTA V RP)
 
-Bot Discord tático em **Python (`discord.py 2.7` + Components V2)** desenvolvido para organizar o efetivo, padronizar registros e hierarquia, contabilizar apreensões com inferência inteligente de veículos e manter auditoria automática do **Grupamento de Apoio Rápido (1º BPM)**.
+Bot Discord tático em **Python (`discord.py 2.7` + Components V2)** criado para o desenvolvimento e organização de **Roleplay (GTA RP) no GTA V**, voltado à gestão de efetivo, padronização de registros e hierarquia, contabilização de apreensões com inferência inteligente de veículos e auditoria automática de uma corporação policial fictícia (**Grupamento de Apoio Rápido — 1º BPM**).
+
+> [!NOTE]
+> Projeto desenvolvido exclusivamente para fins de **Roleplay (GTA RP / GTA V)** e organização de comunidades no Discord, sem qualquer vínculo com instituições policiais reais.
 
 > [!TIP]
 > Este repositório contém o **Bot Discord**. Para visualizar estatísticas, lista de pilotos, boletins de apreensão e gerar relatórios oficiais em PDF A4 pelo navegador, utilize em conjunto o repositório complementar: **[`gar-painel`](https://github.com/ronizada/gar-painel)** (conectado ao mesmo banco de dados).

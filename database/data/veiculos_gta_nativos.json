@@ -1,0 +1,2960 @@
+[
+  {
+    "nome": "10F",
+    "spawn": "tenf",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "10F Widebody",
+    "spawn": "tenf2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "190z",
+    "spawn": "z190",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "300R",
+    "spawn": "r300",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "811",
+    "spawn": "pfister811",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "8F Drafter",
+    "spawn": "drafter",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "9F",
+    "spawn": "ninef",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "9F Cabrio",
+    "spawn": "ninef2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Adder",
+    "spawn": "adder",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Akuma",
+    "spawn": "akuma",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Aleutian",
+    "spawn": "aleutian",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Alpha",
+    "spawn": "alpha",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Arbiter GT",
+    "spawn": "arbitergt",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Asbo",
+    "spawn": "asbo",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Asea",
+    "spawn": "asea",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Asterope",
+    "spawn": "asterope",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Asterope GZ",
+    "spawn": "asterope2",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Astrale",
+    "spawn": "astrale",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Astron",
+    "spawn": "astron",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Astron Custom",
+    "spawn": "astron2",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Autarch",
+    "spawn": "autarch",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Avarus",
+    "spawn": "avarus",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Bagger",
+    "spawn": "bagger",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Baller",
+    "spawn": "baller",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Baller LE",
+    "spawn": "baller3",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Baller LE LWB",
+    "spawn": "baller4",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Baller ST",
+    "spawn": "baller7",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Baller ST-D",
+    "spawn": "baller8",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Banshee",
+    "spawn": "banshee",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Banshee 900R",
+    "spawn": "banshee2",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Banshee GTS",
+    "spawn": "banshee3",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Bati 801",
+    "spawn": "bati",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Bati 801RR",
+    "spawn": "bati2",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Beater Dukes",
+    "spawn": "dukes3",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "BeeJay XL",
+    "spawn": "bjxl",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Bestia GTS",
+    "spawn": "bestiagts",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "BF400",
+    "spawn": "bf400",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Bifta",
+    "spawn": "bifta",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Bison",
+    "spawn": "bison",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Blade",
+    "spawn": "blade",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Blazer",
+    "spawn": "blazer",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Blazer Lifeguard",
+    "spawn": "blazer2",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Blista",
+    "spawn": "blista",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Blista Compact",
+    "spawn": "blista2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Blista Kanjo",
+    "spawn": "kanjo",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Bobcat XL",
+    "spawn": "bobcatxl",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Bodhi",
+    "spawn": "bodhi2",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Boor",
+    "spawn": "boor",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Brawler",
+    "spawn": "brawler",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Brigham",
+    "spawn": "brigham",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Brioso 300",
+    "spawn": "brioso2",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Brioso 300 Widebody",
+    "spawn": "brioso3",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Brioso R/A",
+    "spawn": "brioso",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Broadway",
+    "spawn": "broadway",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Buccaneer",
+    "spawn": "buccaneer",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Buccaneer Custom",
+    "spawn": "buccaneer2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Buffalo",
+    "spawn": "buffalo",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Buffalo EVX",
+    "spawn": "buffalo5",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Buffalo S",
+    "spawn": "buffalo2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Bullet",
+    "spawn": "bullet",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Burger Shot Stallion",
+    "spawn": "stalion2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Burrito",
+    "spawn": "burrito",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Calico GTF",
+    "spawn": "calico",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Caracara 4x4",
+    "spawn": "caracara2",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Carbon RS",
+    "spawn": "carbonrs",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Carbonizzare",
+    "spawn": "carbonizzare",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Casco",
+    "spawn": "casco",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Castigator",
+    "spawn": "castigator",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cavalcade",
+    "spawn": "cavalcade",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cavalcade XL",
+    "spawn": "cavalcade3",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Chavos V6",
+    "spawn": "chavosv6",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cheburek",
+    "spawn": "cheburek",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cheetah",
+    "spawn": "cheetah",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cheetah Classic",
+    "spawn": "cheetah2",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Chimera",
+    "spawn": "chimera",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Chino",
+    "spawn": "chino",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Chino Custom",
+    "spawn": "chino2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cinquemila",
+    "spawn": "cinquemila",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cliffhanger",
+    "spawn": "cliffhanger",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Clique",
+    "spawn": "clique",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Clique Wagon",
+    "spawn": "clique2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Club",
+    "spawn": "club",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cognoscenti",
+    "spawn": "cognoscenti",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cognoscenti 55",
+    "spawn": "cog55",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cognoscenti Cabrio",
+    "spawn": "cogcabrio",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Comet",
+    "spawn": "comet2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Comet Retro Custom",
+    "spawn": "comet3",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Comet S2",
+    "spawn": "comet6",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Comet S2 Cabrio",
+    "spawn": "comet7",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Comet SR",
+    "spawn": "comet5",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Contender",
+    "spawn": "contender",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Coquette",
+    "spawn": "coquette",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Coquette BlackFin",
+    "spawn": "coquette3",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Coquette Classic",
+    "spawn": "coquette2",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Coquette D1",
+    "spawn": "coquette5",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Coquette D10",
+    "spawn": "coquette4",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Coquette D5",
+    "spawn": "coquette6",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Corsita",
+    "spawn": "corsita",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cyclone",
+    "spawn": "cyclone",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cyclone II",
+    "spawn": "cyclone2",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Cypher",
+    "spawn": "cypher",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Daemon",
+    "spawn": "daemon",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Daemon Custom",
+    "spawn": "daemon2",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Defiler",
+    "spawn": "defiler",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Desert Raid",
+    "spawn": "trophytruck2",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Deveste Eight",
+    "spawn": "deveste",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Deviant",
+    "spawn": "deviant",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Diabolus",
+    "spawn": "diablous",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Diabolus Custom",
+    "spawn": "diablous2",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dilettante",
+    "spawn": "dilettante",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dominator",
+    "spawn": "dominator",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dominator ASP",
+    "spawn": "dominator7",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dominator FX",
+    "spawn": "dominator10",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dominator GT",
+    "spawn": "dominator9",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dominator GTT",
+    "spawn": "dominator8",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dominator GTX",
+    "spawn": "dominator3",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dorado",
+    "spawn": "dorado",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Double-T",
+    "spawn": "double",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Draugur",
+    "spawn": "draugur",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Drift Tampa",
+    "spawn": "drifttampa",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Drift Walton L35",
+    "spawn": "driftl352",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Drift Yosemite",
+    "spawn": "driftyosemite",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dubsta",
+    "spawn": "dubsta",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dubsta 6x6",
+    "spawn": "dubsta3",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Duke O'Death",
+    "spawn": "dukes2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dukes",
+    "spawn": "dukes",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dune Buggy",
+    "spawn": "dune",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Duneloader",
+    "spawn": "dloader",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Dynasty",
+    "spawn": "dynasty",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Elegy Retro Custom",
+    "spawn": "elegy",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Elegy RH8",
+    "spawn": "elegy2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Ellie",
+    "spawn": "ellie",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Emerus",
+    "spawn": "emerus",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Emperor",
+    "spawn": "emperor",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Enduro",
+    "spawn": "enduro",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Entity MT",
+    "spawn": "entity3",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Entity XF",
+    "spawn": "entityxf",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Entity XXR",
+    "spawn": "entity2",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Envisage",
+    "spawn": "envisage",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Esskey",
+    "spawn": "esskey",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "ETR1",
+    "spawn": "sheava",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Eudora",
+    "spawn": "eudora",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Euros",
+    "spawn": "drifteuros",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Euros X32",
+    "spawn": "eurosx32",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Everon",
+    "spawn": "everon",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Everon RS",
+    "spawn": "everon3",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Exemplar",
+    "spawn": "exemplar",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "F620",
+    "spawn": "f620",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Faction",
+    "spawn": "faction",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Faction Custom 1",
+    "spawn": "faction2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Faction Custom Donk",
+    "spawn": "faction3",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Fagaloa",
+    "spawn": "fagaloa",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Faggio",
+    "spawn": "faggio2",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Faggio Mod",
+    "spawn": "faggio3",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Faggio Sport",
+    "spawn": "faggio",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "FCR 1000",
+    "spawn": "fcr",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "FCR 1000 Custom",
+    "spawn": "fcr2",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Felon",
+    "spawn": "felon",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Felon GT",
+    "spawn": "felon2",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Feltzer",
+    "spawn": "feltzer2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Feltzer Classic",
+    "spawn": "feltzer3",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Firebolt ASP",
+    "spawn": "firebolt",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Flash GT",
+    "spawn": "flashgt",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "FMJ",
+    "spawn": "fmj",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "FMJ MK V",
+    "spawn": "fmj2",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "FQ 2",
+    "spawn": "fq2",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "FR36",
+    "spawn": "driftfr36",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Freecrawler",
+    "spawn": "freecrawler",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Fugitive",
+    "spawn": "fugitive",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Furia",
+    "spawn": "furia",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Furore GT",
+    "spawn": "furoregt",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Fusilade",
+    "spawn": "fusilade",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Futo",
+    "spawn": "driftfuto2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Futo GTX",
+    "spawn": "driftfuto",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Gang Burrito",
+    "spawn": "gburrito2",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Gargoyle",
+    "spawn": "gargoyle",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Gauntlet",
+    "spawn": "gauntlet",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Gauntlet Classic",
+    "spawn": "gauntlet3",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Gauntlet Classic Custom",
+    "spawn": "gauntlet5",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Gauntlet Hellfire",
+    "spawn": "driftgauntlet4",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "GB200",
+    "spawn": "gb200",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Glendale",
+    "spawn": "glendale",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Glendale Custom",
+    "spawn": "glendale2",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Go Go Monkey Blista",
+    "spawn": "blista3",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "GP1",
+    "spawn": "gp1",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Granger",
+    "spawn": "granger",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Greenwood",
+    "spawn": "greenwood",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Gresley",
+    "spawn": "gresley",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Growler",
+    "spawn": "growler",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "GT500",
+    "spawn": "gt500",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "GT750",
+    "spawn": "gt750",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Habanero",
+    "spawn": "habanero",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hakuchou",
+    "spawn": "hakuchou",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hakuchou Drag",
+    "spawn": "hakuchou2",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hardy",
+    "spawn": "drifthardy",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hellion",
+    "spawn": "hellion",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hermes",
+    "spawn": "hermes",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hexer",
+    "spawn": "hexer",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hot Rod Blazer",
+    "spawn": "blazer3",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hotknife",
+    "spawn": "hotknife",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hotring Everon",
+    "spawn": "everon2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hotring Hellfire",
+    "spawn": "gauntlet6",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hotring Sabre",
+    "spawn": "hotring",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Huntley S",
+    "spawn": "huntley",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Hustler",
+    "spawn": "hustler",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "I-Wagen",
+    "spawn": "iwagen",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Ignus",
+    "spawn": "ignus",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Imorgon",
+    "spawn": "imorgon",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Impaler",
+    "spawn": "impaler",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Impaler LX",
+    "spawn": "impaler6",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Impaler SZ",
+    "spawn": "impaler5",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Infernus",
+    "spawn": "infernus",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Infernus Classic",
+    "spawn": "infernus2",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Ingot",
+    "spawn": "ingot",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Injection",
+    "spawn": "bfinjection",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Innovation",
+    "spawn": "innovation",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Intruder",
+    "spawn": "intruder",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Issi",
+    "spawn": "issi2",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Issi Classic",
+    "spawn": "issi3",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Issi Rally",
+    "spawn": "issi8",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Issi Sport",
+    "spawn": "issi7",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Itali Classic",
+    "spawn": "itali2",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Itali GTB",
+    "spawn": "italigtb",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Itali GTB Custom",
+    "spawn": "italigtb2",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Itali GTO",
+    "spawn": "italigto",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Itali GTO Stinger TT",
+    "spawn": "stingertt",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Itali RSX",
+    "spawn": "italirsx",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Jackal",
+    "spawn": "jackal",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "JB 700",
+    "spawn": "jb700",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Jester",
+    "spawn": "jester",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Jester (Racecar)",
+    "spawn": "jester2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Jester Classic",
+    "spawn": "driftjester3",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Jester RR",
+    "spawn": "driftjester",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Jester RR Widebody",
+    "spawn": "jester5",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Jugular",
+    "spawn": "jugular",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Kalahari",
+    "spawn": "kalahari",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Kamacho",
+    "spawn": "kamacho",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Kanjo SJ",
+    "spawn": "kanjosj",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Khamelion",
+    "spawn": "khamelion",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Komoda",
+    "spawn": "komoda",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Krieger",
+    "spawn": "krieger",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Kuruma",
+    "spawn": "kuruma",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "La Coureuse",
+    "spawn": "coureur",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Landstalker",
+    "spawn": "landstalker",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Landstalker XL",
+    "spawn": "landstalker2",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Lectro",
+    "spawn": "lectro",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "LM87",
+    "spawn": "lm87",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Locust",
+    "spawn": "locust",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Lost Slamvan",
+    "spawn": "slamvan2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "LSCM Cheetah Classic",
+    "spawn": "cheetah3",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Luiva",
+    "spawn": "luiva",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Lynx",
+    "spawn": "lynx",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Mamba",
+    "spawn": "mamba",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Manana",
+    "spawn": "manana",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Manana Custom",
+    "spawn": "manana2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Manchez",
+    "spawn": "manchez",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Manchez Scout",
+    "spawn": "manchez2",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Manchez Scout C",
+    "spawn": "manchez3",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Massacro",
+    "spawn": "massacro",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Massacro (Racecar)",
+    "spawn": "massacro2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Mesa",
+    "spawn": "mesa",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Michelli GT",
+    "spawn": "michelli",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Minimus",
+    "spawn": "minimus",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Minivan",
+    "spawn": "minivan",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Minivan Custom",
+    "spawn": "minivan2",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Monroe",
+    "spawn": "monroe",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "MonstroCiti",
+    "spawn": "monstrociti",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Moonbeam",
+    "spawn": "moonbeam",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Moonbeam Custom",
+    "spawn": "moonbeam2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Nebula Turbo",
+    "spawn": "driftnebula",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Nemesis",
+    "spawn": "nemesis",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Neo",
+    "spawn": "neo",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Neon",
+    "spawn": "neon",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Nero",
+    "spawn": "nero",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Nero Custom",
+    "spawn": "nero2",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Nightblade",
+    "spawn": "nightblade",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Nightshade",
+    "spawn": "nightshade",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Niobe",
+    "spawn": "niobe",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Novak",
+    "spawn": "novak",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Omnis",
+    "spawn": "omnis",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Omnis e-GT",
+    "spawn": "omnisegt",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Oracle",
+    "spawn": "oracle2",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Oracle XS",
+    "spawn": "oracle",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Osiris",
+    "spawn": "osiris",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Outlaw",
+    "spawn": "outlaw",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Panthere",
+    "spawn": "panthere",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Panto",
+    "spawn": "panto",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Paradise",
+    "spawn": "paradise",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Paragon R",
+    "spawn": "paragon",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Paragon S",
+    "spawn": "paragon3",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Pariah",
+    "spawn": "pariah",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Patriot",
+    "spawn": "patriot",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Patriot Stretch",
+    "spawn": "patriot2",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "PCJ 600",
+    "spawn": "pcj",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Penetrator",
+    "spawn": "penetrator",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Penumbra",
+    "spawn": "penumbra",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Penumbra FF",
+    "spawn": "penumbra2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Peyote",
+    "spawn": "peyote",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Peyote Custom",
+    "spawn": "peyote3",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Peyote Gasser",
+    "spawn": "peyote2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Phoenix",
+    "spawn": "phoenix",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Picador",
+    "spawn": "picador",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Pigalle",
+    "spawn": "pigalle",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Pipistrello",
+    "spawn": "pipistrello",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Pisswasser Dominator",
+    "spawn": "dominator2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Pizza Boy",
+    "spawn": "pizzaboy",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Pony",
+    "spawn": "pony",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Postlude",
+    "spawn": "postlude",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Powersurge",
+    "spawn": "powersurge",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Prairie",
+    "spawn": "prairie",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Premier",
+    "spawn": "premier",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Previon",
+    "spawn": "previon",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Primo",
+    "spawn": "primo",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Primo Custom",
+    "spawn": "primo2",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Radius",
+    "spawn": "radi",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Raiden",
+    "spawn": "raiden",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rampant Rocket",
+    "spawn": "rrocket",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rancher XL",
+    "spawn": "rancherxl",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rapid GT",
+    "spawn": "rapidgt",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rapid GT Classic",
+    "spawn": "rapidgt3",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rapid GT X",
+    "spawn": "rapidgt4",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Raptor",
+    "spawn": "raptor",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rat Bike",
+    "spawn": "ratbike",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rat-Loader",
+    "spawn": "ratloader",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rat-Truck",
+    "spawn": "ratloader2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Ratel",
+    "spawn": "ratel",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "RE-7B",
+    "spawn": "le7b",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Reaper",
+    "spawn": "reaper",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rebel",
+    "spawn": "rebel2",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rebla GTS",
+    "spawn": "rebla",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Redwood Gauntlet",
+    "spawn": "gauntlet2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Reever",
+    "spawn": "reever",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Regina",
+    "spawn": "regina",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Remus",
+    "spawn": "driftremus",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Retinue",
+    "spawn": "retinue",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Retinue Mk II",
+    "spawn": "retinue2",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rhapsody",
+    "spawn": "rhapsody",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rhinehart",
+    "spawn": "rhinehart",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Riata",
+    "spawn": "riata",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rocoto",
+    "spawn": "rocoto",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Romero Hearse",
+    "spawn": "romero",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Roosevelt",
+    "spawn": "btype",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Roosevelt Valor",
+    "spawn": "btype3",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "RT3000",
+    "spawn": "driftrt3000",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Ruffian",
+    "spawn": "ruffian",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Ruiner",
+    "spawn": "ruiner",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Ruiner ZZ-8",
+    "spawn": "ruiner4",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rumpo",
+    "spawn": "rumpo",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rumpo Custom",
+    "spawn": "rumpo3",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Ruston",
+    "spawn": "ruston",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Rusty Rebel",
+    "spawn": "rebel",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "S80RR",
+    "spawn": "s80",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "S95",
+    "spawn": "s95",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sabre Turbo",
+    "spawn": "sabregt",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sabre Turbo Custom",
+    "spawn": "sabregt2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sanchez",
+    "spawn": "sanchez2",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sanchez (livery)",
+    "spawn": "sanchez",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sandking SWB",
+    "spawn": "sandking2",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sandking XL",
+    "spawn": "sandking",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "SC1",
+    "spawn": "sc1",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Schafter",
+    "spawn": "schafter2",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Schafter LWB",
+    "spawn": "schafter4",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Schafter V12",
+    "spawn": "schafter3",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Schlagen GT",
+    "spawn": "schlagen",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Schwartzer",
+    "spawn": "schwarzer",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Seminole",
+    "spawn": "seminole",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Seminole Frontier",
+    "spawn": "seminole2",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sentinel",
+    "spawn": "sentinel2",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sentinel Classic Widebody",
+    "spawn": "driftsentinel",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sentinel GTS",
+    "spawn": "sentinel5",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sentinel XS",
+    "spawn": "driftsentinel2",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sentinel XS4",
+    "spawn": "sentinel6",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Serrano",
+    "spawn": "serrano",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Seven-70",
+    "spawn": "seven70",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Shinobi",
+    "spawn": "shinobi",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Slamvan",
+    "spawn": "slamvan",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Slamvan Custom",
+    "spawn": "slamvan3",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "SM722",
+    "spawn": "sm722",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sovereign",
+    "spawn": "sovereign",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Specter",
+    "spawn": "specter",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Specter Custom",
+    "spawn": "specter2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Speedo",
+    "spawn": "speedo",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sprunk Buffalo",
+    "spawn": "buffalo3",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Squaddie",
+    "spawn": "squaddie",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Stafford",
+    "spawn": "stafford",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Stallion",
+    "spawn": "stalion",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Stanier",
+    "spawn": "stanier",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Stinger",
+    "spawn": "stinger",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Stinger GT",
+    "spawn": "stingergt",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Stratum",
+    "spawn": "stratum",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Street Blazer",
+    "spawn": "blazer4",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Streiter",
+    "spawn": "streiter",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Stretch",
+    "spawn": "stretch",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Stryder",
+    "spawn": "stryder",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sugoi",
+    "spawn": "sugoi",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sultan",
+    "spawn": "sultan",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sultan Classic",
+    "spawn": "sultan2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sultan RS",
+    "spawn": "sultanrs",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Sultan RS Classic",
+    "spawn": "sultan3",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Super Diamond",
+    "spawn": "superd",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Surano",
+    "spawn": "surano",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Surfer",
+    "spawn": "surfer",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Surfer Custom",
+    "spawn": "surfer3",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Surge",
+    "spawn": "surge",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Suzume",
+    "spawn": "suzume",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Swinger",
+    "spawn": "swinger",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "T20",
+    "spawn": "t20",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tahoma Coupe",
+    "spawn": "tahoma",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tailgater",
+    "spawn": "tailgater",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tailgater S",
+    "spawn": "tailgater2",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Taipan",
+    "spawn": "taipan",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tampa",
+    "spawn": "tampa",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tampa GT",
+    "spawn": "tampa4",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tempesta",
+    "spawn": "tempesta",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Terminus",
+    "spawn": "terminus",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tezeract",
+    "spawn": "tezeract",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Thrax",
+    "spawn": "thrax",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Thrust",
+    "spawn": "thrust",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tigon",
+    "spawn": "tigon",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Torero",
+    "spawn": "torero",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Torero XO",
+    "spawn": "torero2",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tornado",
+    "spawn": "tornado",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tornado Custom",
+    "spawn": "tornado5",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Toros",
+    "spawn": "toros",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Trophy Truck",
+    "spawn": "trophytruck",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tropos Rallye",
+    "spawn": "tropos",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tulip",
+    "spawn": "tulip",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tulip M-100",
+    "spawn": "tulip2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Turismo Classic",
+    "spawn": "turismo2",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Turismo Omaggio",
+    "spawn": "turismo3",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Turismo R",
+    "spawn": "turismor",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tyrant",
+    "spawn": "tyrant",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Tyrus",
+    "spawn": "tyrus",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Uranus LozSpeed",
+    "spawn": "uranus",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "V-STR",
+    "spawn": "vstr",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vacca",
+    "spawn": "vacca",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vader",
+    "spawn": "vader",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vagner",
+    "spawn": "vagner",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vagrant",
+    "spawn": "vagrant",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vamos",
+    "spawn": "vamos",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vectre",
+    "spawn": "vectre",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Verlierer",
+    "spawn": "verlierer2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Verus",
+    "spawn": "verus",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Veto Classic",
+    "spawn": "veto",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Veto Modern",
+    "spawn": "veto2",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vigero",
+    "spawn": "vigero",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vigero ZX",
+    "spawn": "vigero2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vigero ZX Convertible",
+    "spawn": "vigero3",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vindicator",
+    "spawn": "vindicator",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Virgo",
+    "spawn": "virgo",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Virgo Classic",
+    "spawn": "virgo3",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Virgo Classic Custom",
+    "spawn": "virgo2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Virtue",
+    "spawn": "virtue",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Visione",
+    "spawn": "visione",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vivanite",
+    "spawn": "vivanite",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Voltic",
+    "spawn": "voltic",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Voodoo",
+    "spawn": "voodoo2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Voodoo Custom",
+    "spawn": "voodoo",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vorschlaghammer",
+    "spawn": "driftvorschlag",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Vortex",
+    "spawn": "vortex",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Walton L35",
+    "spawn": "l35",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Walton L35 Stock",
+    "spawn": "l352",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Warrener",
+    "spawn": "warrener",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Warrener HKR",
+    "spawn": "warrener2",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Washington",
+    "spawn": "washington",
+    "categoria": "Sedã",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Weevil",
+    "spawn": "weevil",
+    "categoria": "Compacto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Weevil Custom",
+    "spawn": "weevil2",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Windsor",
+    "spawn": "windsor",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Windsor Drop",
+    "spawn": "windsor2",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Winky",
+    "spawn": "winky",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Wolfsbane",
+    "spawn": "wolfsbane",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Woodlander",
+    "spawn": "woodlander",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "X-treme",
+    "spawn": "xtreme",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "X80 Proto",
+    "spawn": "prototipo",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "XA-21",
+    "spawn": "xa21",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "XLS",
+    "spawn": "xls",
+    "categoria": "SUV",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Yosemite",
+    "spawn": "yosemite",
+    "categoria": "Muscle",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Yosemite 1500",
+    "spawn": "yosemite1500",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Yosemite Rancher",
+    "spawn": "yosemite3",
+    "categoria": "Off-Road",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Youga",
+    "spawn": "youga",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Youga Classic",
+    "spawn": "youga2",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Youga Classic 4x4",
+    "spawn": "youga3",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Youga Custom",
+    "spawn": "youga4",
+    "categoria": "Van",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Z-Type",
+    "spawn": "ztype",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Zeno",
+    "spawn": "zeno",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Zentorno",
+    "spawn": "zentorno",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Zion",
+    "spawn": "zion",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Zion Cabrio",
+    "spawn": "zion2",
+    "categoria": "Coupé",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Zion Classic",
+    "spawn": "zion3",
+    "categoria": "Esportivo Clássico",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Zombie Bobber",
+    "spawn": "zombiea",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Zombie Chopper",
+    "spawn": "zombieb",
+    "categoria": "Moto",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "Zorrusso",
+    "spawn": "zorrusso",
+    "categoria": "Super",
+    "origem": "gta_nativo"
+  },
+  {
+    "nome": "ZR350",
+    "spawn": "driftzr350",
+    "categoria": "Esportivo",
+    "origem": "gta_nativo"
+  }
+]

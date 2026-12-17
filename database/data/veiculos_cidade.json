@@ -1,0 +1,638 @@
+[
+  {
+    "nome": "Toyota Corolla",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Hyundai I30N",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mercedes E55 W210 AMG",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Volkswagen Golf MK7",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Cypher CTX",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Cypher CTX 2",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Elegy RH-5",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Dinka Jester",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Comet S1T",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Sunrise R",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Romulus",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "MK2S95",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Dominator GSX",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Argento 7 FS",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mogul RS",
+    "spawn": null,
+    "categoria": "Tier B",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Renault Duster",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Alfa Romeo Giulia",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Audi RS3",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Audi RS5",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Bentley GT",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Cadillac CT5-V",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Dodge Ram TRX",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "McLaren Senna GTR",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Ferrari 458 Italia",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Ford Ranger Wildtrak",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Lamborghini Huracan",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mercedes Brabus E63S",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mercedes Class X",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mitsubishi Lancer Evo X",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Nissan GT-R50",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Porsche 918 Spider",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Porsche Cayenne Turbo S",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Porsche Panamera",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Subaru Impreza WRX STI",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Tesla Model S",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Tesla Model 3",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Honda Civic FK8",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Toyota Tundra",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Volkswagen Amarok",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Chevrolet S10",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Dodge Ram 2500",
+    "spawn": null,
+    "categoria": "Tier A",
+    "origem": "cidade"
+  },
+  {
+    "nome": "BMW F850",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Honda GL 1800 Goldwing",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "MV Agusta Brutale",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Honda CB500X",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Kawasaki Ninja ZX-25R",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Harley-Davidson Fat Boy",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Harley-Davidson Iron 883",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Harley-Davidson Road Glide CVO",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Harley-Davidson Road King",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Harley-Davidson Street Bob",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Harley-Davidson V-Rod",
+    "spawn": null,
+    "categoria": "Tier A · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Lexus LFA 2011",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Nissan Skyline R34",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Nissan Skyline R33",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Nissan GT-R35 LibertyWalk",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Nissan GT-R35 Nismo",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Corvette C6",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Porsche GT3 RS",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "BMW M2R",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Lexus LC500",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Nissan Silvia S14",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Nissan Silvia S15",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Dodge Challenger",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Corvette C7",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Audi TT RS",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "BMW M3 G80",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Dodge Charger RedEye",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Lamborghini Temerário",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Aston Martin Vantage",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Audi RS6",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Bugatti Chiron 2019",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "BMW M3 E46",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Ferrari 812 Superfast",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Honda Integra Type R DC5",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Koenigsegg Agera RS",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Lamborghini Aventador",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Lamborghini Sian-R",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "McLaren P1",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mercedes A45 AMG",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mercedes GT63S",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mitsubishi Lancer Evo IX",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Nissan 180SX",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Toyota GT86",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Toyota Supra A90",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mazda RX-7",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Honda S2000",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mercedes-AMG SL 63",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Toyota GR Corolla",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "BMW R1200",
+    "spawn": null,
+    "categoria": "Tier S · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Triumph Tiger 1200",
+    "spawn": null,
+    "categoria": "Tier S · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Honda Africa Twin",
+    "spawn": null,
+    "categoria": "Tier S · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "BMW S1000R",
+    "spawn": null,
+    "categoria": "Tier S · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Honda CBR 1000RR-R",
+    "spawn": null,
+    "categoria": "Tier S · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Suzuki Hayabusa",
+    "spawn": null,
+    "categoria": "Tier S · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Yamaha YZF R1",
+    "spawn": null,
+    "categoria": "Tier S · Moto",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Lamborghini Urus",
+    "spawn": null,
+    "categoria": "Neon",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Audi Q8",
+    "spawn": null,
+    "categoria": "Neon",
+    "origem": "cidade"
+  },
+  {
+    "nome": "BMW XM",
+    "spawn": null,
+    "categoria": "Neon",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Pounder",
+    "spawn": null,
+    "categoria": "Caminhão",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Aston Martin DBS Superleggera",
+    "spawn": null,
+    "categoria": "Tier S",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Lamborghini Gallardo",
+    "spawn": null,
+    "categoria": "Neon",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Supra MK4",
+    "spawn": null,
+    "categoria": "Neon",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Mazda RX-8",
+    "spawn": null,
+    "categoria": "Neon",
+    "origem": "cidade"
+  },
+  {
+    "nome": "Ferrari Purosangue",
+    "spawn": null,
+    "categoria": "Neon",
+    "origem": "cidade"
+  },
+  {
+    "nome": "BMW X7",
+    "spawn": null,
+    "categoria": "Neon",
+    "origem": "cidade"
+  }
+]

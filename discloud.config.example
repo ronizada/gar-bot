@@ -1,0 +1,8 @@
+# Renomeie para discloud.config antes de subir na Discloud
+NAME=Bot-GAR
+TYPE=bot
+MAIN=bot.py
+RAM=512
+AUTORESTART=true
+VLAN=true
+VERSION=latest
